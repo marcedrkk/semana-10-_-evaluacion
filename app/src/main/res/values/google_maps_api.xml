@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- clave de la api de google maps, necesaria para que funcione el mapa -->
+    <string name="google_maps_key" translatable="false">AIzaSyCiSyECVSyexJq5xQDj8vnKncFVXQAb4vE</string>
+</resources>
